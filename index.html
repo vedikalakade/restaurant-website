@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Stay Premium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <h1>Royal Stay</h1>
+  <ul>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#booking">Book</a></li>
+  </ul>
+  <button onclick="toggleTheme()">🌙</button>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <h2>Luxury Experience 🍽️</h2>
+  <p>Feel the taste of elegance</p>
+  <button onclick="scrollToMenu()">Explore</button>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+
+  <div class="cards">
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="front">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+        </div>
+        <div class="back">
+          <h3>Salad</h3>
+          <p>Healthy & Fresh</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="front">
+          <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d">
+        </div>
+        <div class="back">
+          <h3>Burger</h3>
+          <p>Juicy & Delicious</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="front">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+        </div>
+        <div class="back">
+          <h3>Pizza</h3>
+          <p>Cheesy Delight</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery">
+  <h2>Gallery</h2>
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+</section>
+
+<!-- Booking -->
+<section id="booking" class="booking">
+  <h2>Book Table</h2>
+
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="date" id="date">
+  <button onclick="bookNow()">Book</button>
+
+  <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

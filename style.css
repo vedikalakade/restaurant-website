@@ -1,0 +1,114 @@
+ /* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: Arial;
+  transition: 0.3s;
+}
+
+/* Navbar */
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.6);
+  color:rgb(240, 96, 146);
+  backdrop-filter: blur(10px);
+}
+
+nav ul {
+  display:flex;
+  list-style:none;
+}
+
+nav li {
+  margin:0 10px;
+}
+
+/* Hero */
+.hero {
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:rgba(240, 244, 9, 0.922);
+}
+
+/* Menu */
+.menu {
+  padding:50px;
+  text-align:center;
+}
+5
+.cards {
+  display:flex;
+  justify-content:center;
+}
+
+/* Flip Cards */
+.flip-card {
+  width:200px;
+  height:250px;
+  perspective:1000px;
+  margin:10px;
+}
+
+.flip-inner {
+  position:relative;
+  width:100%;
+  height:100%;
+  transition:0.6s;
+  transform-style:preserve-3d;
+}
+
+.flip-card:hover .flip-inner {
+  transform:rotateY(180deg);
+}
+
+.front, .back {
+  position:absolute;
+  width:100%;
+  height:100%;
+  backface-visibility:hidden;
+}
+
+.front img {
+  width:100%;
+  height:100%;
+}
+
+.back {
+  background:black;
+  color:rgb(201, 26, 26);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  transform:rotateY(180deg);
+}
+
+/* Gallery */
+.gallery img {
+  width:100%;
+}
+
+/* Booking */
+.booking {
+  text-align:center;
+  padding:40px;
+}
+
+.booking input {
+  margin:10px;
+  padding:10px;
+}
+
+/* Dark Mode */
+.dark {
+  background:black;
+  color:white;
+}
